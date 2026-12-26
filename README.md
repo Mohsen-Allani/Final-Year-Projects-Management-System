@@ -78,4 +78,4 @@ src/main/resources/com/example/projectmanager/
 
 ## Authors
 
-[Mohsen Allani](https://github.com/Mohsen-Allani) and [Mahmoud BenAbdelkader](https://github.com/Mahmoud-ABK), April 2024. This repository continues their [shared project](https://github.com/Mahmoud-ABK/Final-year-project-management-tool-Java-project-).
+[Mohsen Allani](https://github.com/Mohsen-Allani) and [Mahmoud BenAbdelkader](https://github.com/Mahmoud-ABK), April 2024.
