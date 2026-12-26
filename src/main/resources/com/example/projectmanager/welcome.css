@@ -1,0 +1,21 @@
+.welcome {
+    -fx-background-color: white;
+}
+
+.title {
+    -fx-font: bold 48px "System";
+    -fx-text-fill: #ac156e;
+}
+
+.button {
+    -fx-background-color: linear-gradient(to bottom, #458be3, #3579bd);
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 8, 0.2, 1, 2);
+    -fx-font: bold 34px "Tahoma";
+    -fx-text-fill: white;
+}
+
+.button:hover {
+    -fx-background-color: #0f50a2;
+}

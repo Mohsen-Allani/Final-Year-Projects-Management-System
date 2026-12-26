@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.projectmanager.controller.HomeController"
+            prefHeight="737" prefWidth="1135" styleClass="panel">
+    <AnchorPane layoutX="22" layoutY="15" prefHeight="200" prefWidth="330" styleClass="card">
+        <ImageView fitHeight="112" fitWidth="112" layoutX="30" layoutY="24" preserveRatio="true">
+            <Image url="@images/users.png"/>
+        </ImageView>
+        <Label fx:id="totalStudents" layoutY="14" styleClass="card-number" text="0" AnchorPane.rightAnchor="24"/>
+        <Label alignment="CENTER" layoutY="160" styleClass="card-title" text="TOTAL STUDENTS" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"/>
+    </AnchorPane>
+    <AnchorPane layoutX="402" layoutY="15" prefHeight="200" prefWidth="330" styleClass="card">
+        <ImageView fitHeight="112" fitWidth="112" layoutX="30" layoutY="24" preserveRatio="true">
+            <Image url="@images/tick.png"/>
+        </ImageView>
+        <Label fx:id="assignedStudents" layoutY="14" styleClass="card-number" text="0" AnchorPane.rightAnchor="24"/>
+        <Label alignment="CENTER" layoutY="160" styleClass="card-title" text="WITH A PROJECT" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"/>
+    </AnchorPane>
+    <AnchorPane layoutX="782" layoutY="15" prefHeight="200" prefWidth="330" styleClass="card">
+        <ImageView fitHeight="112" fitWidth="112" layoutX="30" layoutY="24" preserveRatio="true">
+            <Image url="@images/cross.png"/>
+        </ImageView>
+        <Label fx:id="unassignedStudents" layoutY="14" styleClass="card-number" text="0" AnchorPane.rightAnchor="24"/>
+        <Label alignment="CENTER" layoutY="160" styleClass="card-title" text="WITHOUT A PROJECT" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0"/>
+    </AnchorPane>
+    <AnchorPane layoutX="22" layoutY="232" prefHeight="490" prefWidth="1090" styleClass="panel">
+        <BarChart fx:id="defendedChart" animated="false" legendVisible="false" categoryGap="90" layoutX="20" layoutY="15" prefHeight="460" prefWidth="1050" title="Students who have defended their project">
+            <xAxis>
+                <CategoryAxis/>
+            </xAxis>
+            <yAxis>
+                <NumberAxis fx:id="studentAxis" autoRanging="false" minorTickVisible="false"/>
+            </yAxis>
+        </BarChart>
+    </AnchorPane>
+</AnchorPane>

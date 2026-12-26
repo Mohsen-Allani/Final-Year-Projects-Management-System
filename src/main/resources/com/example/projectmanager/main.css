@@ -1,0 +1,112 @@
+.content {
+    -fx-background-color: white;
+}
+
+.panel {
+    -fx-background-color: white;
+    -fx-background-radius: 8px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.45), 6, 0, 0, 0);
+}
+
+/* Header */
+.header {
+    -fx-background-color: linear-gradient(to top right, #0f50a2, #a4d8ff);
+}
+
+.header .label {
+    -fx-font: 18px "Tahoma";
+    -fx-text-fill: white;
+}
+
+.header .button,
+.menu .button {
+    -fx-background-color: transparent;
+    -fx-cursor: hand;
+}
+
+/* Side menu */
+.menu {
+    -fx-background-color: linear-gradient(to bottom right, #0f50a2, #a4d8ff);
+}
+
+.menu-circle {
+    -fx-fill: transparent;
+    -fx-stroke: white;
+    -fx-stroke-width: 3px;
+}
+
+.menu .menu-title {
+    -fx-font: bold 32px "Tahoma";
+    -fx-text-fill: white;
+}
+
+.menu .button {
+    -fx-font: bold 13px "Tahoma";
+    -fx-text-fill: white;
+}
+
+.menu .button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+}
+
+.menu .selected,
+.menu .selected:hover {
+    -fx-background-color: linear-gradient(to bottom right, #0f50a2, #a4d8ff);
+}
+
+/* Home page */
+.card {
+    -fx-background-color: linear-gradient(to bottom right, #0f50a2, #a4d8ff);
+    -fx-background-radius: 10px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.45), 6, 0, 0, 0);
+}
+
+.card-number {
+    -fx-font: 41px "Arial";
+}
+
+.card-title {
+    -fx-font: 20px "Tahoma";
+}
+
+.chart-title {
+    -fx-font: bold 20px "Tahoma";
+    -fx-text-fill: #ac156e;
+}
+
+.chart-bar {
+    -fx-bar-fill: #458be3;
+}
+
+.axis {
+    -fx-tick-label-font: 13px "Tahoma";
+}
+
+/* Forms */
+.page-title {
+    -fx-font: bold 26px "Tahoma";
+    -fx-text-fill: #ac156e;
+}
+
+.field-label {
+    -fx-font-size: 16px;
+}
+
+.search-field {
+    -fx-font-size: 18px;
+}
+
+.action-button {
+    -fx-background-color: #891259, #ac156e;
+    -fx-background-insets: 0, 2;
+    -fx-background-radius: 10px, 8px;
+    -fx-cursor: hand;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-graphic-text-gap: 10px;
+    -fx-text-fill: white;
+}
+
+.action-button:hover {
+    -fx-background-color: #891259, #7e0e4d;
+}
