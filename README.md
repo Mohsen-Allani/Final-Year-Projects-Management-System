@@ -2,9 +2,7 @@
 
 A desktop application that follows the final year projects of an institute: who works on what, who supervises, who sits on the jury, and when and how the defense went.
 
-![Demo of the application](docs/demo.gif)
-
-[Watch the demo in full quality](docs/demo.mp4)
+![Demo: a project gets its jury, its defense and its grade](docs/demo.webp)
 
 ## What it does
 
