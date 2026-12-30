@@ -65,12 +65,12 @@ The application connects to `localhost:3306` as `root` without a password, the d
 
 ```
 database/                                     script of the database and sample data
-src/main/java/com/example/projectmanager/
+src/main/java/finalyearprojects/
     App.java                                  starts the application
     controller/                               one controller per page
     database/                                 one class per table
     model/                                    student, teacher, project, jury, defense
-src/main/resources/com/example/projectmanager/
+src/main/resources/finalyearprojects/
     *.fxml, *.css, images/                    layouts, styles and pictures
 ```
 
