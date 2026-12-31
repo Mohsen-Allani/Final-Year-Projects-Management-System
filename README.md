@@ -1,8 +1,8 @@
 # Final Year Projects Management System
 
-A desktop application that follows the final year projects of an institute: who works on what, who supervises, who sits on the jury, and when and how the defense went.
+A desktop application built for the ISIMM administration to follow final year projects: who works on what, who supervises, who sits on the jury, and when and how the defense went.
 
-![Demo: a project gets its jury, its defense and its grade](docs/demo.webp)
+![Demo: from registering students and teachers to the results by program](docs/demo.webp)
 
 ## What it does
 
@@ -80,4 +80,4 @@ src/main/resources/finalyearprojects/
 
 ## License
 
-The code is under the [MIT License](LICENSE). The institute logo and the pictures are not covered.
+The code is under the [MIT License](LICENSE). The ISIMM logo and the pictures are not covered.
