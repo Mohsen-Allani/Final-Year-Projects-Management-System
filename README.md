@@ -77,3 +77,7 @@ src/main/resources/finalyearprojects/
 ## Authors
 
 [Mohsen Allani](https://github.com/Mohsen-Allani) and [Mahmoud BenAbdelkader](https://github.com/Mahmoud-ABK), April 2024.
+
+## License
+
+The code is under the [MIT License](LICENSE). The institute logo and the pictures are not covered.
